@@ -1,0 +1,9 @@
+/build/
+__pycache__/
+*.pyc
+/ViceWave-*-win64.zip
+/ViceHook-*-windows-x64.zip
+/electron-*-win32-x64.zip
+/mods/SourceHanSansSC-Medium.otf
+/mods/ViceHook.dll
+/mods/ViceWaveStandalone.asi

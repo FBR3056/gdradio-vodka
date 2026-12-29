@@ -1,0 +1,11 @@
+# Setup.ps1 verifies the original bytes, including upstream line endings.
+/mods/SourceHanSans-LICENSE.txt -text
+/mods/ViceHook-LICENSE.txt -text
+/mods/ViceHook-NOTICE.md -text
+/mods/ViceWave-LICENSE.txt -text
+/mods/ViceWave-NOTICES.txt -text
+*.asi binary
+*.dll binary
+*.otf binary
+*.zip binary
+*.png binary

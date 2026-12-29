@@ -1,0 +1,7 @@
+{
+  "name": "gdradio",
+  "productName": "GDRadio",
+  "version": "2.3.0",
+  "private": true,
+  "main": "main.cjs"
+}
